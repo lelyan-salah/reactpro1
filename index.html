@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoodsPage</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--------------------------------------------------------------->
+    <header class="navigation">
+      <!-------------------------------------------------------------->
+      <nav>
+        <section class="first_black_navigation">
+          <div class="tel-mail">
+            <a href="tel:+8001234567890" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="size-4">
+                <path fill-rule="evenodd" d="m3.855 7.286 1.067-.534a1 1 0 0 0 .542-1.046l-.44-2.858A1 1 0 0 0 4.036 2H3a1 1 0 0 0-1 1v2c0 .709.082 1.4.238 2.062a9.012 9.012 0 0 0 6.7 6.7A9.024 9.024 0 0 0 11 14h2a1 1 0 0 0 1-1v-1.036a1 1 0 0 0-.848-.988l-2.858-.44a1 1 0 0 0-1.046.542l-.534 1.067a7.52 7.52 0 0 1-4.86-4.859Z" clip-rule="evenodd" />
+              </svg>
+              (+800) 123 456 7890
+            </a>
+
+            <a href="mailto:manaer@shop.com" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path d="M3 4a2 2 0 0 0-2 2v1.161l8.441 4.221a1.25 1.25 0 0 0 1.118 0L19 7.162V6a2 2 0 0 0-2-2H3Z" />
+                <path d="m19 8.839-7.77 3.885a2.75 2.75 0 0 1-2.46 0L1 8.839V14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.839Z" />
+              </svg>
+              manaer@shop.com
+            </a>
+          </div>
+          <div class="more-detailes">
+            <a href="/store-location" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path fill-rule="evenodd" d="m9.69 18.933.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 0 0 .281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 1 0 3 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 0 0 2.273 1.765 11.842 11.842 0 0 0 .976.544l.062.029.018.008.006.003ZM10 11.25a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z" clip-rule="evenodd" />
+              </svg>
+              Location store
+            </a>
+
+            <a href="/blog" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 0 1 3.5 2h9A1.5 1.5 0 0 1 14 3.5v11.75A2.75 2.75 0 0 0 16.75 18h-12A2.75 2.75 0 0 1 2 15.25V3.5Zm3.75 7a.75.75 0 0 0 0 1.5h4.5a.75.75 0 0 0 0-1.5h-4.5ZM0 3zm0 0z" clip-rule="evenodd" />
+                <path d="M16.5 6.5h-1v8.75a1.25 1.25 0 1 0 2.5 0V8a1.5 1.5 0 0 0-1.5-1.5Z" />
+              </svg>
+              Blog
+            </a>
+
+            <a href="/guarantee-policy" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path fill-rule="evenodd" d="M10 1c3.866 0 7 1.79 7 4s-3.134 4-7 4-7-1.79-7-4 3.134-4 7-4Zm5.694 8.13c.464-.264.91-.583 1.306-.952V10c0 2.21-3.134 4-7 4s-7-1.79-7-4V8.178c.396.37.842.688 1.306.953C5.838 10.006 7.854 10.5 10 10.5s4.162-.494 5.694-1.37ZM3 13.179V15c0 2.21 3.134 4 7 4s7-1.79 7-4v-1.822c-.396.37-.842.688-1.306.953-1.532.875-3.548 1.369-5.694 1.369s-4.162-.494-5.694-1.37A7.009 7.009 0 0 1 3 13.179Z" clip-rule="evenodd" />
+              </svg>
+              Guarantee
+            </a>
+
+            <a href="/payment-methods" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path fill-rule="evenodd" d="M2.5 4A1.5 1.5 0 0 0 1 5.5V6h18v-.5A1.5 1.5 0 0 0 17.5 4h-15ZM19 8.5H1v6A1.5 1.5 0 0 0 2.5 16h15a1.5 1.5 0 0 0 1.5-1.5v-6ZM3 13.25a.75.75 0 0 1 .75-.75h1.5a.75.75 0 0 1 0 1.5h-1.5a.75.75 0 0 1-.75-.75Zm4.75-.75a.75.75 0 0 0 0 1.5h3.5a.75.75 0 0 0 0-1.5h-3.5Z" clip-rule="evenodd" />
+              </svg>
+              Payment
+            </a>
+
+            <a href="/shipping-delivery" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path fill-rule="evenodd" d="M4.606 12.97a.75.75 0 0 1-.134 1.051 2.494 2.494 0 0 0-.93 2.437 2.494 2.494 0 0 0 2.437-.93.75.75 0 1 1 1.186.918 3.995 3.995 0 0 1-4.482 1.332.75.75 0 0 1-.461-.461 3.994 3.994 0 0 1 1.332-4.482.75.75 0 0 1 1.052.134Z" clip-rule="evenodd" />
+                <path fill-rule="evenodd" d="M5.752 12A13.07 13.07 0 0 0 8 14.248v4.002c0 .414.336.75.75.75a5 5 0 0 0 4.797-6.414 12.984 12.984 0 0 0 5.45-10.848.75.75 0 0 0-.735-.735 12.984 12.984 0 0 0-10.849 5.45A5 5 0 0 0 1 11.25c.001.414.337.75.751.75h4.002ZM13 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" clip-rule="evenodd" />
+              </svg>
+              Delivery
+            </a>
+
+            <a href="/register-signin" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                <path d="M10 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3.465 14.493a1.23 1.23 0 0 0 .41 1.412A9.957 9.957 0 0 0 10 18c2.31 0 4.438-.784 6.131-2.1.43-.333.604-.903.408-1.41a7.002 7.002 0 0 0-13.074.003Z" />
+              </svg>
+              Register or Sign in
+            </a>
+          </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------           -->
+
+        <section class="seconed_white_navagiation">
+          <div class="first_inner_white_nav">
+            <h1 class="logo"><span>YOU</span><span class="black-word">SHOP</span></h1>
+            <p class="description-sentense">Description of your <br />online store</p>
+            <div class="search">
+              <input type="text" placeholder="Search" class="search-box" /><span class="search_icon"
+                ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z" clip-rule="evenodd" />
+                </svg>
+              </span>
+            </div>
+            <p class="time">7 days a week from<br />8:00 am to 5:00 pm</p>
+            <div></div>
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="hearticon">
+                <path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z" />
+              </svg>
+            </div>
+
+            <div class="my_cart">
+              <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="shopicon">
+                  <path d="M1 1.75A.75.75 0 0 1 1.75 1h1.628a1.75 1.75 0 0 1 1.734 1.51L5.18 3a65.25 65.25 0 0 1 13.36 1.412.75.75 0 0 1 .58.875 48.645 48.645 0 0 1-1.618 6.2.75.75 0 0 1-.712.513H6a2.503 2.503 0 0 0-2.292 1.5H17.25a.75.75 0 0 1 0 1.5H2.76a.75.75 0 0 1-.748-.807 4.002 4.002 0 0 1 2.716-3.486L3.626 2.716a.25.25 0 0 0-.248-.216H1.75A.75.75 0 0 1 1 1.75ZM6 17.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0ZM15.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z" />
+                </svg>
+              </div>
+              <div class="shopdetailes">
+                <span class="boldcart">My Cart</span> <br />
+                &#36;0&#46;00
+              </div>
+            </div>
+          </div>
+          <!-------------------------------------------------------------------->
+
+          <!---------------------------------------------------------------------->
+
+          <section class="seconed_inner_white_nav">
+            <div class="allcat">
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                  <path fill-rule="evenodd" d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z" clip-rule="evenodd" />
+                </svg>
+              </span>
+              <a href="#" class="ancor">All Categories</a>
+            </div>
+
+            <div class="anotherlinks">
+              <a href="#">Apple</a>
+              <a href="#">Samsung</a>
+              <a href="#">Meizu</a>
+              <a href="#">Xiaomi</a>
+              <a href="#">Honor</a>
+              <a href="#">Huawei</a>
+              <a href="#">Asus</a>
+              <a href="#">Nokia</a>
+              <a href="#">Motorola</a>
+              <a href="#">Caterpillar</a>
+            </div>
+          </section>
+
+          <!------------------------------------------------------------------->
+        </section>
+      </nav>
+    </header>
+
+    <!------------------------------------------------------------------------------>
+
+    <main class="container content">
+      <!----------------------------------------------------------------------->
+      <div class="middle_white_page">
+        <p class="taps">Home / Categories / Tablet &#38; Laptop Accessories</p>
+        <h3 class="accessories-title">Tablet &#38; Laptops Accessories</h3>
+        <!-------------------------------------------------------------------------------->
+        <section class="main-content">
+          <div>
+            <aside class="your-options">
+              <h3>&#9660; Related Categories</h3>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="right-arrow">
+                  <path fill-rule="evenodd" d="M11.78 5.22a.75.75 0 0 1 0 1.06L8.06 10l3.72 3.72a.75.75 0 1 1-1.06 1.06l-4.25-4.25a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" /></svg
+                >Categories
+              </p>
+              <p id="sepecial-tap">Tablet &#38; Laptop Accessories</p>
+
+              <!------------------------------------------------------------------>
+              <hr />
+              <!------------------------------------------------------------->
+              <h3>&#9660; Refine by</h3>
+              <div class="in-box"><input type="text" placeholder="Android 6.0" class="in-device-version" /><span class="x">&#215;</span></div>
+              <button class="clear-button">Clear All</button>
+              <!----------------------------------------------------------------------->
+              <hr />
+              <!---------------------------------------------->
+              <h3>&#9660; Price</h3>
+              <div class="two-ranges">
+                <input type="range" id="minPrice" name="min_price" min="55" max="5000" value="55" class="another-range" />
+                <input type="range" id="maxPrice" name="max_price" min="55" max="5000" value="5000" class="another-range" />
+                <div class="track-filler"></div>
+              </div>
+
+              <p class="price-paragraph"><span>Price:</span> <span class="price-value-text"> &#36;55 &ndash; &#36;5000</span></p>
+              <!------------------------------------------------->
+              <hr />
+              <!------------------------------------------------------>
+              <h3>&#9660; Operating System</h3>
+              <p class="selected-android">Androis 6&#46;0</p>
+              <p>Androis 5&#46;1</p>
+              <p>Androis 5&#46;0</p>
+              <p class="last-android">Androis 4&#46;4</p>
+              <!--------------------------------------------------------->
+              <hr />
+              <!------------------------------------------------------------>
+              <h3>&#9660; Screen Size</h3>
+              <p>1920&#215;1200</p>
+              <p>1280&#215;800</p>
+              <p>2560&#215;1600</p>
+              <p>1920&#215;1080</p>
+              <p>2048&#215;1536</p>
+              <p>1920*1280</p>
+              <p class="last-size">1024&#215;600</p>
+              <!----------------------------------------------------------->
+              <hr />
+              <!------------------------------------------------>
+              <h3>&#9658; Procesor Core</h3>
+              <!------------------------------------------------->
+              <hr />
+              <!--------------------------------------------------->
+              <h3>&#9658; Tablet Data Capacity</h3>
+              <!--------------------------------------------->
+              <hr />
+              <!-------------------------------------------->
+              <h3>&#9658; Procesor Core</h3>
+              <!----------------------------------------------->
+              <hr />
+              <!----------------------------------------------->
+              <h3>&#9658; Tablet Data Capacity</h3>
+            </aside>
+
+            <!------------------------------------------------------------------->
+            <div class="products">
+              <h3 class="product-tag">Product tag</h3>
+              <button class="product-butt">Asus tablet</button>
+              <button class="product-butt">Windows tablet</button>
+              <button class="product-butt">Xiaomi tablet</button>
+              <button class="product-butt hover">Hover</button>
+            </div>
+          </div>
+          <!------------------------------------------------------------------>
+          <div class="big-div">
+            <div class="showing_sort">
+              <div class="icons-between-result">
+                <span
+                  ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="between square-icon">
+                    <path fill-rule="evenodd" d="M4.25 2A2.25 2.25 0 0 0 2 4.25v2.5A2.25 2.25 0 0 0 4.25 9h2.5A2.25 2.25 0 0 0 9 6.75v-2.5A2.25 2.25 0 0 0 6.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 2 13.25v2.5A2.25 2.25 0 0 0 4.25 18h2.5A2.25 2.25 0 0 0 9 15.75v-2.5A2.25 2.25 0 0 0 6.75 11h-2.5Zm9-9A2.25 2.25 0 0 0 11 4.25v2.5A2.25 2.25 0 0 0 13.25 9h2.5A2.25 2.25 0 0 0 18 6.75v-2.5A2.25 2.25 0 0 0 15.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 11 13.25v2.5A2.25 2.25 0 0 0 13.25 18h2.5A2.25 2.25 0 0 0 18 15.75v-2.5A2.25 2.25 0 0 0 15.75 11h-2.5Z" clip-rule="evenodd" />
+                  </svg>
+
+                  <!---------->
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="between lines-icon">
+                    <path d="M2 4.5A2.5 2.5 0 0 1 4.5 2h11a2.5 2.5 0 0 1 0 5h-11A2.5 2.5 0 0 1 2 4.5ZM2.75 9.083a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5H2.75ZM2.75 12.663a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5H2.75ZM2.75 16.25a.75.75 0 0 0 0 1.5h14.5a.75.75 0 1 0 0-1.5H2.75Z" />
+                  </svg>
+                </span>
+                <!---------->
+                <p class="result-num">Showing 16 / 125 results</p>
+              </div>
+
+              <!--------------------->
+              <div class="sort-container">
+                <span class="sort">Sort by: </span>
+                <select name="sort_by" id="sort-results">
+                  <option value="price" selected>price low to high</option>
+                </select>
+              </div>
+            </div>
+            <!------------------------------------------------------------------------------>
+            <div class="devices">
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="Lenovo P8 Tab3 8 Plus" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Lenovo P8 Tab3 8 Plus</p>
+                <p>&#36;329.99</p>
+              </div>
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="Teclast X10 Quad Core 3G" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Teclast X10 Quad Core 3G</p>
+                <p>&#36;150.99</p>
+              </div>
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="BDF 10 inch Design 3G" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>BDF 10 inch Design 3G</p>
+                <p>&#36;329.99</p>
+              </div>
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="BDF 10 inch Octa Core" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>BDF 10 inch Octa Core</p>
+                <p>&#36;50.00</p>
+              </div>
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="Teclast P89H 7.85 inch Tablet" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Teclast P89H 7.85 inch Tablet</p>
+                <p>&#36;421.99</p>
+              </div>
+              <!------------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="10.1 inch Android 6.0 32GB" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>10.1 inch Android 6.0 32GB</p>
+                <p>&#36;865.40</p>
+              </div>
+              <!----------------------------------------------------------------------->
+              <div class="device-detaile" id="choosen_device">
+                <!------------------------->
+                <div class="fifty"><p>-50%</p></div>
+                <!----->
+                <div>
+                  <img src="mobil1.webp" alt="Aoson R102 10.1 inch" />
+                </div>
+                <!------->
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Aoson R102 10.1 inch</p>
+                <p class="two-prices"><strong class="price-now">&#36;159.00</strong> <del class="price-old">&#36;320.00</del></p>
+                <div>
+                  <button>Add to cart</button>
+                  <button>&#9825;</button>
+                </div>
+              </div>
+              <!--------------------------------------------------------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="FULCOL 10 inch Tablet PC Octa" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>FULCOL 10 inch Tablet PC Octa</p>
+                <p>&#36;312.99</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile" id="new-device">
+                <div>
+                  <div class="new">
+                    <p>New</p>
+                  </div>
+                </div>
+                <img src="mobil1.webp" alt="LZWIN 2018 Android 10 Core" />
+
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>LZWIN 2018 Android 10 Core</p>
+                <p>&#36;100.99</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="BMXC 10 Inch Tablet PC 3G 4G" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>BMXC 10 Inch Tablet PC 3G 4G</p>
+                <p>&#36;99.99</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="Luxury Golden 10.1 inch" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Luxury Golden 10.1 inch</p>
+                <p>&#36;156.00</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="FULCOL 10 Inch Tablet PC" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>FULCOL 10 Inch Tablet PC</p>
+                <p>&#36;1025.00</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="CARBAYTA 10.1' Android 10" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>CARBAYTA 10.1' Android 10</p>
+                <p>&#36;329.99</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="CONGWEI 10 inch Deca Core" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>CONGWEI 10 inch Deca Core</p>
+                <p>&#36;85.00</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="BOBARRY 10 inch Android" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>BOBARRY 10 inch Android</p>
+                <p>&#36;65.99</p>
+              </div>
+              <!------------------------------>
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="Lenovo YOGA BOOK X90L" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Lenovo YOGA BOOK X90L</p>
+                <p>&#36;136.50</p>
+              </div>
+            </div>
+
+            <!------------------------------------------------------->
+            <button class="more-butt">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="load-icon">
+                <path fill-rule="evenodd" d="M15.312 11.424a5.5 5.5 0 0 1-9.201 2.466l-.312-.311h2.433a.75.75 0 0 0 0-1.5H3.989a.75.75 0 0 0-.75.75v4.242a.75.75 0 0 0 1.5 0v-2.43l.31.31a7 7 0 0 0 11.712-3.138.75.75 0 0 0-1.449-.39Zm1.23-3.723a.75.75 0 0 0 .219-.53V2.929a.75.75 0 0 0-1.5 0V5.36l-.31-.31A7 7 0 0 0 3.239 8.188a.75.75 0 1 0 1.448.389A5.5 5.5 0 0 1 13.89 6.11l.311.31h-2.432a.75.75 0 0 0 0 1.5h4.243a.75.75 0 0 0 .53-.219Z" clip-rule="evenodd" />
+              </svg>
+              Show more
+            </button>
+            <!------------------------------------------------>
+
+            <div>
+              <ul class="pages_numbers">
+                <li class="another-num"><a href="#" class="arrow">&lt;</a></li>
+                <li class="another-num"><a href="#" class="page-number active">1</a></li>
+                <li class="another-num"><a href="#" class="page-number">2</a></li>
+                <li class="another-num"><a href="#" class="page-number">3</a></li>
+                <li class="another-num"><a href="#" class="page-number">4</a></li>
+                <li class="another-num"><a href="#" class="page-number">5</a></li>
+                <li><span class="dots">...</span></li>
+                <li class="another-num"><a href="#" class="page-number">26</a></li>
+                <li class="another-num"><a href="#" class="arrow">&gt;</a></li>
+              </ul>
+            </div>
+
+            <!----------------------------------------------------------------->
+
+            <h2 class="recently">Recently Viewed</h2>
+            <!----------------------------------------->
+            <div class="recently_devices">
+              <!---------------------------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="LZWIN 2018 Android 10 Core" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>LZWIN 2018 Android 10 Core</p>
+                <p>&#36;19.99</p>
+              </div>
+              <!---------------->
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="BMXC 10 Inch Tablet PC 3G 4G" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>BMXC 10 Inch Tablet PC 3G 4G</p>
+                <p>&#36;99.99</p>
+              </div>
+              <!----------------------->
+              <div class="device-detaile">
+                <img src="mobile2.webp" alt="Luxury Golden 10.1 inch" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>Luxury Golden 10.1 inch</p>
+                <p>&#36;156.00</p>
+              </div>
+              <!---------------------------->
+              <div class="device-detaile">
+                <img src="mobil1.webp" alt="FULCOL 10 Inch Tablet PC" />
+                <span>&#9733;&#9733;&#9733;&#9733;</span>
+                <span>&#9734;</span>
+                <p>FULCOL 10 Inch Tablet PC</p>
+                <p>&#36;1025.00</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-------------------------------->
+      <section class="bottom_darkwhite_page">
+        <p class="keyword">Most Search Keywords</p>
+
+        <div class="keyword-line">
+          <strong class="category-title">Laptops: </strong>
+          <span class="types">Appleo Laptop</span> | <span class="types">Acero Laptop</span> | <span class="types">Samsing Laptop</span> | <span class="types">Lenov Laptop</span> | <span class="types">Sonyo Laptop</span> | <span class="types">Delli Laptop</span> | <span class="types">Asuso Laptop</span> | <span class="types">Toshibao Laptop</span> | <span class="types">LGG Laptop</span> |
+          <span class="types">HPO Laptop</span>
+        </div>
+        <!------------------------------>
+        <div class="keyword-line">
+          <strong class="category-title">Tablet: </strong>
+          <span class="types">FUKIO Watches</span> | <span class="types">Titan Watches</span> | <span class="types">Casioo Watches</span> | <span class="types">Fastrack Watches</span> | <span class="types">Timexi Watches</span> | <span class="types">Fossili Watches</span> | <span class="types">Dieselo Watches</span> | <span class="types">Toshibao Watches</span> |
+          <span class="types">Luxury Watches</span>
+        </div>
+        <!------------------------------>
+        <div class="keyword-line">
+          <strong class="category-title">Mobile phone: </strong>
+          <span class="types">Shoes</span> | <span class="types">Casual Shoes</span> | <span class="types">Sports Shoes</span> | <span class="types">Adidasi Shoes</span> | <span class="types">Gas Shoes</span> | <span class="types">Pumai Shoes</span> | <span class="types">Reeboki Shoes</span> | <span class="types">Woodlandi Shoes</span> | <span class="types">Red Tape Shoes</span> |
+          <span class="types">Nikes Shoes</span>
+        </div>
+        <!------------------------------>
+      </section>
+    </main>
+    <!------------------------------>
+    <footer class="footer">
+      <div class="f-container">
+        <div>
+          <h4>Contact us</h4>
+          <div class="Contact-us">
+            <a href="tel:+8001234567890">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="footer-svg">
+                <path fill-rule="evenodd" d="m3.855 7.286 1.067-.534a1 1 0 0 0 .542-1.046l-.44-2.858A1 1 0 0 0 4.036 2H3a1 1 0 0 0-1 1v2c0 .709.082 1.4.238 2.062a9.012 9.012 0 0 0 6.7 6.7A9.024 9.024 0 0 0 11 14h2a1 1 0 0 0 1-1v-1.036a1 1 0 0 0-.848-.988l-2.858-.44a1 1 0 0 0-1.046.542l-.534 1.067a7.52 7.52 0 0 1-4.86-4.859Z" clip-rule="evenodd" />
+              </svg>
+              (+800) 123 456 7890
+            </a>
+          </div>
+          <div class="Contact-us">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="footer-svg">
+              <path d="M3 4a2 2 0 0 0-2 2v1.161l8.441 4.221a1.25 1.25 0 0 0 1.118 0L19 7.162V6a2 2 0 0 0-2-2H3Z" />
+              <path d="m19 8.839-7.77 3.885a2.75 2.75 0 0 1-2.46 0L1 8.839V14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.839Z" />
+            </svg>
+            <a href="mailto:manaer@shop.com"> manaer@shop.com </a>
+          </div>
+          <div class="Contact-us">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="footer-svg">
+              <path fill-rule="evenodd" d="m9.69 18.933.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 0 0 .281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 1 0 3 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 0 0 2.273 1.765 11.842 11.842 0 0 0 .976.544l.062.029.018.008.006.003ZM10 11.25a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z" clip-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="Contact-us">
+            <a href="/store-location">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="footer-svg"></svg>
+              Location store
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Policies &amp; info</h4>
+          <ul>
+            <li><a href="#">Terms Conditions</a></li>
+            <li><a href="#">Policy for Sellers</a></li>
+            <li><a href="#">Policy for Buyers</a></li>
+            <li><a href="#">Shipping &amp; Refund</a></li>
+            <li><a href="#">Wholesale Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Seller Login</a></li>
+            <li><a href="#">Seller Sign up</a></li>
+            <li><a href="#">Seller Handbook</a></li>
+            <li><a href="#">Seller Control</a></li>
+            <li><a href="#">Panel Seller FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>My account</h4>
+          <ul>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Balcony Tabl</a></li>
+            <li><a href="#">Bar Units</a></li>
+            <li><a href="#">Beds</a></li>
+            <li><a href="#">Bedside Tables</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Subscribe now</h4>
+          <p>Contrary to popular belief of Lorem Ipsum Latin amet latin from.</p>
+          <form>
+            <input type="email" placeholder="Your E-mail address" />
+            <button type="submit">&#x27A4;</button>
+          </form>
+          <div>
+            <a href="#">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>Facebook</title>
+                <path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" />
+              </svg>
+            </a>
+            <a href="#">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>Fauna</title>
+                <path d="M17.864 5.034c-1.454.496-2.155 1.385-2.632 2.77-.123.369-.43.778-.777 1.053l1.193 1.306-3.787-2.706L1.411 0s.754 5.003 1.015 6.844c.185 1.298.5 1.88 1.5 2.47l.401.22 1.724.928-1.024-.543 4.726 2.636-.031.07-5.087-2.407c.27.944.793 2.761 1.016 3.564.238.865.508 1.18 1.331 1.487l1.516.566.94-.378-1.194.81L2.28 24c3.963-3.76 7.319-5.097 9.774-6.19 3.132-1.385 5.018-2.274 6.249-5.468.877-2.242 1.562-5.113 2.432-6.222l1.855-2.423s-3.84 1.039-4.726 1.337z" />
+              </svg>
+            </a>
+            <a href="#">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>YouTube</title>
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+            <a href="#">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>Wikiquote</title>
+                <path d="M10.152 12a4.037 4.037 0 1 1-8.075 0 4.037 4.037 0 0 1 8.075 0zM17.292.822c-.286-.287-.581-.56-.885-.822l-1.528 1.527C17.872 4.036 19.778 7.8 19.778 12s-1.906 7.964-4.899 10.473L16.407 24c.304-.262.6-.535.886-.822A15.705 15.705 0 0 0 21.923 12c0-4.223-1.644-8.192-4.63-11.178zM13.508 2.9L12.03 4.377a9.642 9.642 0 0 1 0 15.246l1.477 1.477a11.712 11.712 0 0 0 0-18.2zm-2.735 2.735L9.349 7.057c1.61 1.057 2.675 2.878 2.675 4.943s-1.065 3.886-2.675 4.943l1.423 1.422A7.884 7.884 0 0 0 14.005 12a7.884 7.884 0 0 0-3.233-6.365z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="end-page">
+        <div class="copy">
+          <p>copyright &#169; 2018 Oleh Chapnov.</p>
+        </div>
+
+        <div class="pay">
+          <div class="svgphoto">
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <title>Visa</title>
+              <path d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z" />
+            </svg>
+          </div>
+          <div class="pay">
+            <div class="svgphoto">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>PayPal</title>
+                <path d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z" />
+              </svg>
+            </div>
+            <div class="svgphoto">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>Visa</title>
+                <path d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z" />
+              </svg>
+            </div>
+            <div class="svgphoto">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>PayPal</title>
+                <path d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z" />
+              </svg>
+            </div>
+            <div class="svgphoto">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>Visa</title>
+                <path d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z" />
+              </svg>
+            </div>
+            <div class="svgphoto">
+              <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <title>PayPal</title>
+                <path d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
